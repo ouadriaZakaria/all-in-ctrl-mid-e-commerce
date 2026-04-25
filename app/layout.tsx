@@ -3,32 +3,34 @@ import { Geist, Geist_Mono } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
+{/*  this part for typography */}
 const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
-
+{/*  this part for the SEO and also the custom clients  */}
 export const metadata: Metadata = {
-  title: 'EcomHub - Your Shopping Destination',
+  title: 'EcomMid - Your Shopping In Control',
   description: 'Shop amazing products with fast shipping, secure checkout, and excellent customer service.',
-  generator: 'v0.app',
+  generator: 'ouadriaZakaria',
   icons: {
     icon: [
       {
-        url: '/icon-light-32x32.png',
+        url: 'logoGray.svg',
         media: '(prefers-color-scheme: light)',
       },
       {
-        url: '/icon-dark-32x32.png',
+        url: 'logoAllinctrl.svg',
         media: '(prefers-color-scheme: dark)',
       },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
+      // {
+      //   url: '',
+      //   type: 'image/svg+xml',
+      // },
+    ]
+    // ,
+    // apple: '',
   },
 }
-
+{/*this part it's the HTML Root creation*/}
 export default function RootLayout({
   children,
 }: Readonly<{
