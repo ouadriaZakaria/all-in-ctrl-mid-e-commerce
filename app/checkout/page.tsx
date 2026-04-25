@@ -210,9 +210,11 @@ export default function CheckoutPage() {
               </div>
 
               {/* Checkout Button */}
-              <Button className="w-full bg-teal-500 hover:bg-teal-600 text-white font-medium py-3">
-                Valider
-              </Button>
+              <Link href="/confirmation">
+                <Button className="w-full bg-teal-500 hover:bg-teal-600 text-white font-medium py-3">
+                  Valider
+                </Button>
+              </Link>
 
               {/* Back to Cart Link */}
               <Link href="/cart" className="block text-center text-sm text-gray-600 hover:text-gray-900 mt-4">
